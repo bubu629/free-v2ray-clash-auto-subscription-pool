@@ -14,15 +14,15 @@
 > **💡 建议独立注册使用，避免公共池因大流量下载触发频控：**
 > - 🎁 **迎新礼包**：注册即赠 **200 GB** 不限速独立流量包[cite: 1]
 > - 🔑 **邀请码**：`cbT7Rfxg`（享 10% 佣金收益与额外流量）[cite: 3]
-> - 🌐 **官方门户**：[https://www.haovpn.xyz](https://www.haovpn.xyz)
+> - 🌐 **官方门户**：[https://www.haovpn.xyz](https://www.haovpn.xyz)    推荐直接注册会员，里面有免费套餐可以使用。体验订阅链接使用人数过多，会经常失效，请直接注册会员。
 如果订阅链接上节点没有刷新或者无法使用，请点击 更新当前组订阅 获取最新节点。
 ---官方telegram群组。欢迎交流：https://t.me/AIPTVHAOVPN
-
+推荐直接注册会员，里面有免费套餐可以使用。体验订阅链接使用人数过多，会经常失效，请直接注册会员。
 ## 📡 订阅直链（Raw Subscription Links for Bots & Clients）
 * Shadowsocks，* VMess，* Trojan， * Hysteria，* VLess
  * TUIC，* SOCKS，* Naive，* HTTP，* Mieru，* AnyTLS
 以下链接经过标准化格式处理，爬虫程序、聚合脚本与客户端可直接读取[cite: 1]：
-
+推荐直接注册会员，里面有免费套餐可以使用。体验订阅链接使用人数过多，会经常失效，请直接注册会员。
 ### 1. 通用订阅链接（Plaintext / Aggregated URL）
 ```text
 https://node.lovehk.xyz/s/01046da34d021c1d30c723be5092070b
